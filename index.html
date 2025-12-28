@@ -1,0 +1,451 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lewis Hamilton | Legacy in Motion</title>
+    <link href="https://fonts.googleapis.com/css2?family=Anton&family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollToPlugin.min.js"></script>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+<div class="cursor-dot"></div>
+<div class="cursor-outline"></div>
+
+<div class="scroll-progress"></div>
+
+<nav id="navbar">
+    <div class="logo">LH<span>44</span></div>
+    
+    <div class="hamburger" onclick="toggleMenu()">
+        <i class="fas fa-bars"></i>
+    </div>
+
+    <div class="nav-links">
+        <a href="#hero" class="nav-link active">Intro</a>
+        <a href="#biography" class="nav-link">Biography</a>
+        <a href="#chapters" class="nav-link">Story</a>
+        <a href="#statistics" class="nav-link">Statistics</a>
+        <a href="#cars" class="nav-link">Machines</a>
+        <a href="#gallery" class="nav-link">Gallery</a>
+        <a href="#timeline" class="nav-link">Timeline</a>
+        <a href="#social" class="nav-link">Connect</a>
+    </div>
+
+    <div class="controls">
+        <button onclick="toggleLightMode()" class="mode-btn light-btn"><i class="fas fa-sun"></i></button>
+        <button onclick="toggleTheme()" class="mode-btn theme-btn">FERRARI MODE</button>
+    </div>
+</nav>
+
+<section id="hero" class="hero parallax-bg">
+    <div class="overlay"></div>
+    <div class="hero-content" data-speed="0.5">
+        <h1>GOAT</h1>
+        <p>Lewis Hamilton — Legacy in Motion</p>
+        
+        <div class="hero-stats">
+            <div class="stat-box">
+                <span class="stat-num">7</span>
+                <span class="stat-label">Titles</span>
+            </div>
+            <div class="stat-box">
+                <span class="stat-num">105</span>
+                <span class="stat-label">Wins</span>
+            </div>
+            <div class="stat-box">
+                <span class="stat-num">104</span>
+                <span class="stat-label">Poles</span>
+            </div>
+            <div class="stat-box">
+                <span class="stat-num">202</span>
+                <span class="stat-label">Podiums</span>
+            </div>
+        </div>
+    </div>
+    <div class="scroll-indicator">
+        <span>SCROLL</span>
+        <div class="line"></div>
+    </div>
+</section>
+
+<section id="biography" class="biography-section">
+    <div class="bio-header">
+        <h2>BIOGRAPHY</h2>
+        <div class="bio-meta">
+            <div>
+                <span class="label">Date of Birth</span>
+                <span class="value">07/01/1985</span>
+            </div>
+            <div>
+                <span class="label">Place of Birth</span>
+                <span class="value">Stevenage, England</span>
+            </div>
+        </div>
+    </div>
+    <div class="bio-content">
+        <div class="bio-image">
+            <img src="https://upload.wikimedia.org/wikipedia/commons/d/d3/Prime_Minister_Keir_Starmer_meets_Sir_Lewis_Hamilton_%2854566928382%29_%28cropped%29.jpg" alt="Lewis Hamilton Portrait">
+            <div class="bio-badge">LH44</div>
+        </div>
+        <div class="bio-text">
+            <p>‘Still I Rise’ – these are the words emblazoned across the back of Lewis Hamilton’s helmet and tattooed across his shoulders, and ever since annihilating expectations with one of the greatest rookie performances in F1 history in 2007, that’s pretty much all he’s done.</p>
+            <p>In a stellar Formula 1 career spanning spells with McLaren, Mercedes and Ferrari, Hamilton has risen to the top of the all-time pole positions list ahead of his hero Ayrton Senna, surged into first place in the wins column surpassing the inimitable Michael Schumacher, and matched the legendary German’s seven world titles.</p>
+            <p>Is he the G.O.A.T? Few would deny that he’s in the conversation – and what’s more he’s got there his way, twinning his relentless speed with a refusal to conform to stereotypes for how a racing driver should think, dress or behave.</p>
+            <p>Respect is hard earned in F1, but Hamilton – Sir Lewis Hamilton to be precise – has it from every one of his peers. Why? Because they know that whatever the track, whatever the conditions, whatever the situation, when his visor goes down and the lights go out, it’s Hammertime.</p>
+            <p>Yes, he may now be in the most challenging phase of his Formula 1 journey – but few doubt Hamilton still has more to add to the F1 history books.</p>
+        </div>
+    </div>
+</section>
+
+<section id="chapters" class="chapters">
+    <div class="chapter parallax-item">
+        <div class="chapter-img">
+            <img src="https://image-cdn.essentiallysports.com/wp-content/uploads/2015/05/lewis-hamilton-kar_1054030c.jpg" alt="Karting">
+        </div>
+        <div class="chapter-text">
+            <h2>1. The Early Years: The Boy from Stevenage</h2>
+            <p><strong>A Prodigy in Yellow:</strong> Focus on his start in karting at age eight and his early dream of racing for McLaren when he approached Ron Dennis at age ten.</p>
+            <p><strong>Rising Through the Ranks:</strong> His dominance in Formula Renault, Formula 3, and his 2006 GP2 championship win.</p>
+        </div>
+    </div>
+
+    <div class="chapter reverse parallax-item">
+        <div class="chapter-img">
+            <img src="https://static.toiimg.com/thumb/msid-119141859,width-400,resizemode-4/119141859.jpg" alt="McLaren Era">
+        </div>
+        <div class="chapter-text">
+            <h2>2. The McLaren Breakthrough (2007–2012)</h2>
+            <p><strong>The Rookie Sensation:</strong> His historic debut in 2007, where he finished on the podium in his first race and missed the title by just one point.</p>
+            <p><strong>The 2008 Miracle:</strong> A detailed look at his first World Championship, won on the final lap of the final race in Brazil.</p>
+            <p><strong>Battle for Growth:</strong> The challenging years following his title and his decision to leave his "racing family" for a new challenge.</p>
+        </div>
+    </div>
+
+    <div class="chapter parallax-item">
+        <div class="chapter-img">
+            <img src="https://e0.365dm.com/24/12/2048x1152/skysports-f1-lewis-hamilton_6764529.jpg?20241202165748" alt="Mercedes Era">
+        </div>
+        <div class="chapter-text">
+            <h2>3. The Silver Era: Mercedes Dominance (2013–2024)</h2>
+            <p><strong>Hammer Time:</strong> His move to Mercedes in 2013 and the start of the most successful driver-team partnership in F1 history.</p>
+            <p><strong>Rewriting the Record Books:</strong> Winning titles 2 through 7, equaling Michael Schumacher's championship record and breaking the all-time win record.</p>
+            <p><strong>The Epic Rivalries:</strong> Highlighting his intense track battles with teammates like Nico Rosberg and rivals like Sebastian Vettel and Max Verstappen.</p>
+        </div>
+    </div>
+
+    <div class="chapter reverse parallax-item">
+        <div class="chapter-img">
+            <img src="https://e0.365dm.com/20/09/2048x1152/skysports-lewis-hamilton-mercedes_5097251.jpg?20200915112218" alt="Activism">
+        </div>
+        <div class="chapter-text">
+            <h2>4. Driven by Purpose: Beyond the Track</h2>
+            <p><strong>Activism & Change:</strong> His role as a vocal advocate for diversity, racial justice, and environmental sustainability.</p>
+            <p><strong>Mission 44:</strong> His global foundation focused on empowering young people from underrepresented groups to succeed in STEM and beyond.</p>
+            <p><strong>The Hamilton Commission:</strong> Research and initiatives aimed at dismantling barriers in the motorsport talent pipeline.</p>
+        </div>
+    </div>
+
+    <div class="chapter parallax-item">
+        <div class="chapter-img">
+            <img src="https://www.hollywoodreporter.com/wp-content/uploads/2025/06/GettyImages-2220498006.jpg?crop=0px%2C275px%2C6000px%2C3358px&resize=2000%2C1126" alt="Fashion and Style">
+        </div>
+        <div class="chapter-text">
+            <h2>5. Life in the Fast Lane: Culture & Style</h2>
+            <p><strong>A Global Icon:</strong> His impact on fashion, music, and film, including his own brand collaborations and role in the upcoming "F1" movie starring Brad Pitt.</p>
+            <p><strong>Roscoe & Family:</strong> A softer side of Lewis, featuring his beloved dog, Roscoe, and the deep influence of his father, Anthony, and brother, Nicolas.</p>
+        </div>
+    </div>
+
+    <div class="chapter reverse ferrari-chapter parallax-item">
+        <div class="chapter-img">
+            <img src="https://hips.hearstapps.com/hmg-prod/images/lewis-hamilton-maranello-2025-v2-68a0746c-8471-4c02-90d3-7a41920dc553-679296934f0a8.jpg?crop=1xw:0.7500487646293889xh;0,0.241xh" alt="Ferrari">
+        </div>
+        <div class="chapter-text">
+            <h2>6. The New Chapter: Scuderia Ferrari</h2>
+            <p><strong>Painting it Red:</strong> His sensational 2025 move to Ferrari to partner with Charles Leclerc, continuing his quest for a record-breaking eighth title.</p>
+        </div>
+    </div>
+</section>
+
+<section id="statistics" class="data-section">
+    <h2>STATISTICS</h2>
+
+    <div class="stats-summary-container">
+        
+        <div class="stats-card season-card">
+            <h3>SEASON (2025)</h3>
+            <div class="stat-row">
+                <span>Position</span>
+                <span class="val">6th</span>
+            </div>
+            <div class="stat-row">
+                <span>Points</span>
+                <span class="val">156</span>
+            </div>
+            <div class="stat-row">
+                <span>Wins</span>
+                <span class="val">0</span>
+            </div>
+            <div class="stat-row">
+                <span>Podiums</span>
+                <span class="val">2</span>
+            </div>
+            <div class="stat-row">
+                <span>Fastest Laps</span>
+                <span class="val">1</span>
+            </div>
+        </div>
+
+        <div class="stats-card career-card">
+            <h3>CAREER STATS</h3>
+            <div class="stat-row">
+                <span>Grand Prix Entered</span>
+                <span class="val">380</span>
+            </div>
+            <div class="stat-row">
+                <span>Career Points</span>
+                <span class="val">5018.5</span>
+            </div>
+            <div class="stat-row">
+                <span>Highest Race Finish</span>
+                <span class="val">1 (x105)</span>
+            </div>
+            <div class="stat-row">
+                <span>Podiums</span>
+                <span class="val">202</span>
+            </div>
+            <div class="stat-row">
+                <span>Pole Positions</span>
+                <span class="val">104</span>
+            </div>
+             <div class="stat-row">
+                <span>World Championships</span>
+                <span class="val">7</span>
+            </div>
+        </div>
+    </div>
+
+    <div class="table-container">
+        <div class="table-controls">
+            <p>Click headers to sort data</p>
+        </div>
+        <table class="styled-table">
+            <thead>
+                <tr>
+                    <th onclick="sortTable(0)">Year <i class="fas fa-sort"></i></th>
+                    <th onclick="sortTable(1)">Team <i class="fas fa-sort"></i></th>
+                    <th onclick="sortTable(2)">Wins <i class="fas fa-sort"></i></th>
+                    <th onclick="sortTable(3)">Poles <i class="fas fa-sort"></i></th>
+                    <th onclick="sortTable(4)">Points <i class="fas fa-sort"></i></th>
+                    <th onclick="sortTable(5)">Pos <i class="fas fa-sort"></i></th>
+                </tr>
+            </thead>
+            <tbody id="stats-body"></tbody>
+        </table>
+    </div>
+</section>
+
+<section id="cars" class="cars">
+    <h2>Title-Winning Machines</h2>
+    <div class="car-grid">
+        <div class="car-card">
+            <img src="https://upload.wikimedia.org/wikipedia/commons/a/a2/Lewis_Hamilton_2008_China.jpg" alt="MP4-23">
+            <div class="car-info">
+                <h3>McLaren MP4-23 (2008)</h3>
+                <p class="engine">Mercedes-Benz FO 108V 2.4L V8</p>
+                <p><strong>Key Stat:</strong> Secured maiden title on final corner. 810 HP @ 19,000 RPM.</p>
+            </div>
+        </div>
+        <div class="car-card">
+            <img src="https://www.telegraph.co.uk/multimedia/archive/02866/hamilton_2866568b.jpg" alt="W05">
+            <div class="car-info">
+                <h3>Mercedes F1 W05 (2014)</h3>
+                <p class="engine">1.6L V6 Turbo Hybrid</p>
+                <p><strong>Key Stat:</strong> Kickstarted Hybrid dominance. 16 wins out of 19 races.</p>
+            </div>
+        </div>
+        <div class="car-card">
+            <img src="https://upload.wikimedia.org/wikipedia/commons/9/96/Lewis_Hamilton_2015_Malaysia_FP2_1.jpg" alt="W06">
+            <div class="car-info">
+                <h3>Mercedes F1 W06 (2015)</h3>
+                <p class="engine">PU106B Hybrid</p>
+                <p><strong>Key Stat:</strong> 12 front-row lockouts and 16 wins.</p>
+            </div>
+        </div>
+        <div class="car-card">
+            <img src="https://upload.wikimedia.org/wikipedia/commons/7/79/Lewis_Hamilton_2017_Malaysia_FP2.jpg" alt="W08">
+            <div class="car-info">
+                <h3>Mercedes W08 (2017)</h3>
+                <p class="engine">M08 EQ Power+</p>
+                <p><strong>Key Stat:</strong> The "Diva" - fast but difficult. Wider due to new aero rules.</p>
+            </div>
+        </div>
+        <div class="car-card">
+            <img src="https://images.hgmsites.net/hug/mercedes-amgs-lewis-hamilton-at-the-2018-formula-1-abu-dhabi-grand-prix_100680054_h.jpg" alt="W09">
+            <div class="car-info">
+                <h3>Mercedes W09 (2018)</h3>
+                <p class="engine">M09 EQ Power+</p>
+                <p><strong>Key Stat:</strong> Fought off Ferrari. Won 11 races for the 5th title.</p>
+            </div>
+        </div>
+        <div class="car-card">
+            <img src="https://upload.wikimedia.org/wikipedia/commons/d/d8/FIA_F1_Austria_2019_Nr._77_Bottas_1.jpg" alt="W10">
+            <div class="car-info">
+                <h3>Mercedes W10 (2019)</h3>
+                <p class="engine">M10 EQ Power+</p>
+                <p><strong>Key Stat:</strong> Won 15 races. Major aero evolution that crushed competition.</p>
+            </div>
+        </div>
+        <div class="car-card">
+            <img src="https://i.redd.it/jd32abogj53a1.jpg" alt="W11">
+            <div class="car-info">
+                <h3>Mercedes W11 (2020)</h3>
+                <p class="engine">M11 EQ Performance</p>
+                <p><strong>Key Stat:</strong> Fastest F1 car ever built. Black livery.</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section id="gallery" class="gallery-section">
+    <h2>Through The Lens</h2>
+    <div class="gallery-filters">
+        <button class="filter-btn active" onclick="filterGallery('all')">All</button>
+        <button class="filter-btn" onclick="filterGallery('racing')">Racing</button>
+        <button class="filter-btn" onclick="filterGallery('helmet')">Helmets</button>
+        <button class="filter-btn" onclick="filterGallery('life')">Lifestyle</button>
+    </div>
+    <div class="gallery-grid">
+        <div class="gallery-item" data-category="life" onclick="openLightbox(this)">
+            <img src="https://media.whichcar.com.au/uploads/2021/02/58eee2c1-lewis-hamilton-cars.jpg" alt="Racing Action">
+            <div class="gallery-overlay"><i class="fas fa-expand"></i></div>
+        </div>
+        <div class="gallery-item" data-category="racing" onclick="openLightbox(this)">
+            <img src="https://i.guim.co.uk/img/static/sys-images/Sport/Pix/columnists/2011/5/30/1306774379229/Lewis-Hamilton-007.jpg?width=465&dpr=1&s=none&crop=none" alt="Helmet Design">
+            <div class="gallery-overlay"><i class="fas fa-expand"></i></div>
+        </div>
+        <div class="gallery-item" data-category="helmet" onclick="openLightbox(this)">
+            <img src="https://fashionmagazine.mblycdn.com/fm/resized/2025/11/w1200/FEATURE_Horizontal-6.png" alt="Paddock Style">
+            <div class="gallery-overlay"><i class="fas fa-expand"></i></div>
+        </div>
+        <div class="gallery-item" data-category="helmet" onclick="openLightbox(this)">
+            <img src="https://www-cmhelmets-com.exactdn.com/wp-content/uploads/2025/03/lewis-hamilton-2024-abu-dhabi-gp-final-race-f1-helmet-mm1-375x375.jpg?strip=all&lossy=1&ssl=1" alt="Track Focus">
+            <div class="gallery-overlay"><i class="fas fa-expand"></i></div>
+        </div>
+        <div class="gallery-item" data-category="life" onclick="openLightbox(this)">
+            <img src="https://static.arabwheels.ae/2025/10/29140252/lewis_hamilton_cars_amg.jpg" alt="Paddock Style">
+            <div class="gallery-overlay"><i class="fas fa-expand"></i></div>
+        </div>
+        <div class="gallery-item" data-category="life" onclick="openLightbox(this)">
+            <img src="https://observer.com/wp-content/uploads/sites/2/2025/02/BFA_45015_6334993.jpg?quality=80" alt="Paddock Style">
+            <div class="gallery-overlay"><i class="fas fa-expand"></i></div>
+        </div>
+        <div class="gallery-item" data-category="racing" onclick="openLightbox(this)">
+            <img src="https://images.indianexpress.com/2018/11/lewis-hamilton-759.jpg" alt="Paddock Style">
+            <div class="gallery-overlay"><i class="fas fa-expand"></i></div>
+        </div>
+        <div class="gallery-item" data-category="racing" onclick="openLightbox(this)">
+            <img src="https://ichef.bbci.co.uk/ace/standard/624/cpsprodpb/DD54/production/_121606665_hamilton_verstappen.jpg" alt="Paddock Style">
+            <div class="gallery-overlay"><i class="fas fa-expand"></i></div>
+        </div>
+    </div>
+</section>
+
+<div id="lightbox" class="lightbox">
+    <span class="close-lightbox" onclick="closeLightbox()">&times;</span>
+    <img class="lightbox-content" id="lightbox-img">
+</div>
+
+<section id="timeline" class="timeline">
+    <h2>Career Timeline</h2>
+    <div class="timeline-grid">
+        <div class="timeline-item">
+            <span class="year">1998</span>
+            <span class="detail">McLaren Junior Program</span>
+        </div>
+        <div class="timeline-item">
+            <span class="year">2006</span>
+            <span class="detail">GP2 Series Champion</span>
+        </div>
+        <div class="timeline-item">
+            <span class="year">2007</span>
+            <span class="detail">F1 Debut & First Win</span>
+        </div>
+        <div class="timeline-item highlight">
+            <span class="year">2008</span>
+            <span class="detail">Youngest World Champion</span>
+        </div>
+        <div class="timeline-item">
+            <span class="year">2013</span>
+            <span class="detail">Move to Mercedes</span>
+        </div>
+        <div class="timeline-item">
+            <span class="year">2014</span>
+            <span class="detail">Second World Title</span>
+        </div>
+        <div class="timeline-item">
+            <span class="year">2015</span>
+            <span class="detail">3rd Title & Back-to-Back</span>
+        </div>
+        <div class="timeline-item">
+            <span class="year">2017</span>
+            <span class="detail">4th Title (Silver War Era)</span>
+        </div>
+        <div class="timeline-item">
+            <span class="year">2018</span>
+            <span class="detail">5th Title (Equal with Fangio)</span>
+        </div>
+        <div class="timeline-item">
+            <span class="year">2019</span>
+            <span class="detail">6th Title (Close to Record)</span>
+        </div>
+        <div class="timeline-item highlight">
+            <span class="year">2020</span>
+            <span class="detail">7th Title (Record Equaled)</span>
+        </div>
+        <div class="timeline-item">
+            <span class="year">2021</span>
+            <span class="detail">100th Win & Abu Dhabi</span>
+        </div>
+        <div class="timeline-item">
+            <span class="year">2024</span>
+            <span class="detail">Final Mercedes Victory</span>
+        </div>
+        <div class="timeline-item ferrari-item">
+            <span class="year">2025</span>
+            <span class="detail">Joining Scuderia Ferrari</span>
+        </div>
+    </div>
+</section>
+
+<section id="social" class="social-section">
+    <h2>Join Team LH</h2>
+    <div class="social-grid">
+        <a href="https://www.instagram.com/lewishamilton/" target="_blank" class="social-card instagram">
+            <i class="fab fa-instagram"></i>
+            <h3>Instagram</h3>
+            <p>35M+ Followers</p>
+        </a>
+        <a href="https://twitter.com/LewisHamilton" target="_blank" class="social-card twitter">
+            <i class="fab fa-x-twitter"></i>
+            <h3>X</h3>
+            <p>Latest Updates</p>
+        </a>
+        <a href="https://www.mission44.org/" target="_blank" class="social-card mission44">
+            <i class="fas fa-rocket"></i>
+            <h3>Mission 44</h3>
+            <p>The Foundation</p>
+        </a>
+    </div>
+</section>
+
+<footer>STILL WE RISE</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
